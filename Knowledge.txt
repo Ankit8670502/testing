@@ -1,0 +1,4 @@
+QualiZeal testing standards:
+1. Every feature must have positive and negative test cases.
+2. Boundary values must be validated.
+3. Performance tests required for APIs.
